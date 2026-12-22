@@ -2,7 +2,7 @@
 
 Tamil Typewriter for Adobe Photoshop on Windows x64, created by NK Creation.
 
-[Download the latest installer](https://github.com/2navinkishore2-wq/VISAI/releases/latest/download/VISAI_Setup.exe) · [All versions](https://github.com/2navinkishore2-wq/VISAI/releases)
+[Website](https://2navinkishore2-wq.github.io/VISAI/) · [Download the latest installer](https://github.com/2navinkishore2-wq/VISAI/releases/latest/download/VISAI_Setup.exe) · [All versions](https://github.com/2navinkishore2-wq/VISAI/releases)
 
 ## Before installing
 
@@ -13,3 +13,4 @@ Use SR-Tamil fonts or, from v0.3, compatible STMZH fonts. Text uses legacy font 
 ## Release archive
 
 Each release provides the original Windows application, installer and SHA-256 checksums. The automatically generated source archives contain the files in this distribution repository. For Windows, choose **VISAI_Setup.exe**.
+
