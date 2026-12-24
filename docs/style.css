@@ -56,10 +56,12 @@ h3{font-size:20px;margin:0;color:#bfbeff}.modes p{margin:3px 0 18px;font-size:15
 .archive-meta{margin:6px 0 14px}
 .card-actions{flex-wrap:wrap;gap:12px;margin-top:auto;padding-top:8px}
 .install-guide{margin-top:20px}
+.ofl-bundle{margin:16px 0 20px;border-color:#70f7dd66;background:linear-gradient(155deg,#182148,#141a36)}
 .uni-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px;margin-top:18px}
-.uni-card{display:flex;flex-direction:column;gap:6px;padding:20px;transition:border-color .2s,transform .2s}
+.uni-card{display:flex;flex-direction:column;gap:8px;padding:20px;transition:border-color .2s,transform .2s}
 .uni-card:hover{border-color:var(--mint);transform:translateY(-2px)}
 .uni-card strong{font-size:16px;color:#fff}
+.uni-dl{margin-top:auto;padding-top:6px;font-size:13px;font-weight:600;color:var(--mint)}
 .video-placeholder{position:relative;width:100%;aspect-ratio:16/9;max-height:520px;border-radius:22px;border:1px dashed #888bff70;background:radial-gradient(ellipse at 50% 40%,#342c7990,transparent 65%),#121733;display:grid;place-items:center;text-align:center;padding:28px;overflow:hidden}
 .vp-inner{max-width:480px}
 .vp-play{width:76px;height:76px;border-radius:50%;margin:0 auto 18px;display:grid;place-items:center;font-size:26px;color:var(--mint);background:#1b2250;border:2px solid #70f7dd80;box-shadow:0 0 40px #70f7dd28;padding-left:4px}
