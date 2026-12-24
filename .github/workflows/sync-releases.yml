@@ -1,0 +1,82 @@
+name: Sync Release Metadata to Website
+
+on:
+  release:
+    types: [published, edited, prereleased, released]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Update docs/releases.json from GitHub Releases
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python3 - <<'PY'
+          import json, os, urllib.request
+
+          repo = os.environ.get("GITHUB_REPOSITORY", "2navinkishore2-wq/VISAI")
+          url = f"https://api.github.com/repos/{repo}/releases?per_page=30"
+          req = urllib.request.Request(url, headers={"Accept": "application/vnd.github+json", "User-Agent": "VISAI-Release-Sync"})
+          tok = os.environ.get("GH_TOKEN")
+          if tok:
+              req.add_header("Authorization", f"Bearer {tok}")
+          with urllib.request.urlopen(req, timeout=20) as resp:
+              releases = json.loads(resp.read().decode("utf-8"))
+
+          def pick(pre):
+              for r in releases:
+                  if r.get("draft"):
+                      continue
+                  if bool(r.get("prerelease")) != pre:
+                      continue
+                  assets = {a["name"]: a for a in r.get("assets", [])}
+                  setup = assets.get("VISAI_Setup.exe")
+                  exe = assets.get("VISAI.exe")
+                  chk = assets.get("SHA256SUMS.txt")
+                  if not setup:
+                      continue
+                  tag = r.get("tag_name", "")
+                  size_mb = f"{setup.get('size', 0) / (1024*1024):.1f}"
+                  return {
+                      "tag": tag,
+                      "version": tag.lstrip("v"),
+                      "title": r.get("name", tag),
+                      "published_at": (r.get("published_at") or "")[:10],
+                      "size_mb": size_mb,
+                      "requires_keyman": tag.startswith("v0.5") or tag.startswith("v0.4") or tag.startswith("v0.3"),
+                      "setup_url": setup.get("browser_download_url", ""),
+                      "exe_url": exe.get("browser_download_url", "") if exe else "",
+                      "checksum_url": chk.get("browser_download_url", "") if chk else "",
+                      "release_url": r.get("html_url", ""),
+                      "notes": (r.get("body") or "").strip().splitlines()[0][:240] if r.get("body") else ""
+                  }
+              return None
+
+          out = {
+              "generated_at": __import__("datetime").datetime.utcnow().isoformat() + "Z",
+              "repo": repo,
+              "stable": pick(False),
+              "beta": pick(True)
+          }
+          with open("docs/releases.json", "w", encoding="utf-8") as f:
+              json.dump(out, f, indent=2, ensure_ascii=False)
+          print("Updated docs/releases.json")
+          PY
+
+      - name: Commit updated metadata if changed
+        run: |
+          if [ -n "$(git status --porcelain docs/releases.json)" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add docs/releases.json
+            git commit -m "Sync website release metadata"
+            git push
+          fi

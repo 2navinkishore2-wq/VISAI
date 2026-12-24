@@ -1,0 +1,19 @@
+﻿{
+  "generated_at": "2026-12-24T04:10:00Z",
+  "repo": "2navinkishore2-wq/VISAI",
+  "stable": {
+    "tag": "v0.6.0",
+    "version": "0.6.0",
+    "title": "Official Stable Release",
+    "published_at": "2026-12-24",
+    "size_mb": "3.37",
+    "requires_keyman": false,
+    "sha256_setup": "ad592dc7aecb97eab26b4ffc95216d5f0e61faf31c8d115300ce7b035f4bf9d9",
+    "setup_url": "https://github.com/2navinkishore2-wq/VISAI/releases/download/v0.6.0/VISAI_Setup.exe",
+    "exe_url": "https://github.com/2navinkishore2-wq/VISAI/releases/download/v0.6.0/VISAI.exe",
+    "checksum_url": "https://github.com/2navinkishore2-wq/VISAI/releases/download/v0.6.0/SHA256SUMS.txt",
+    "release_url": "https://github.com/2navinkishore2-wq/VISAI/releases/tag/v0.6.0",
+    "notes": "Independent Tamil keyboard (no Keyman required), VISAI Kural Groq AI voice dictation, Tamil Font Converter, SR-Tamil & STMZH PUA support, Liquid Glass UI."
+  },
+  "beta": null
+}
