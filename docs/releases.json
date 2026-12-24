@@ -1,19 +1,20 @@
 ﻿{
-  "generated_at": "2026-12-24T04:10:00Z",
+  "generated_at": "2026-12-24T11:36:00Z",
   "repo": "2navinkishore2-wq/VISAI",
   "stable": {
-    "tag": "v0.6.0",
-    "version": "0.6.0",
+    "tag": "v0.6.2",
+    "version": "0.6.2",
     "title": "Official Stable Release",
     "published_at": "2026-12-24",
-    "size_mb": "3.37",
+    "size_mb": "3.46",
     "requires_keyman": false,
-    "sha256_setup": "ad592dc7aecb97eab26b4ffc95216d5f0e61faf31c8d115300ce7b035f4bf9d9",
-    "setup_url": "https://github.com/2navinkishore2-wq/VISAI/releases/download/v0.6.0/VISAI_Setup.exe",
-    "exe_url": "https://github.com/2navinkishore2-wq/VISAI/releases/download/v0.6.0/VISAI.exe",
-    "checksum_url": "https://github.com/2navinkishore2-wq/VISAI/releases/download/v0.6.0/SHA256SUMS.txt",
-    "release_url": "https://github.com/2navinkishore2-wq/VISAI/releases/tag/v0.6.0",
-    "notes": "Independent Tamil keyboard (no Keyman required), VISAI Kural Groq AI voice dictation, Tamil Font Converter, SR-Tamil & STMZH PUA support, Liquid Glass UI."
+    "sha256_setup": "3ec5ff879166afdfb4da5ad0d8be8f402f2feb68e662e2153ae88d7fc7fc672e",
+    "sha256_exe": "403d3d1e4a4f9d215a1d7766304b2d801d2c983e5c2fa09b32db7c9ea4c01b30",
+    "setup_url": "https://github.com/2navinkishore2-wq/VISAI/releases/download/v0.6.2/VISAI_Setup.exe",
+    "exe_url": "https://github.com/2navinkishore2-wq/VISAI/releases/download/v0.6.2/VISAI.exe",
+    "checksum_url": "https://github.com/2navinkishore2-wq/VISAI/releases/download/v0.6.2/SHA256SUMS.txt",
+    "release_url": "https://github.com/2navinkishore2-wq/VISAI/releases/tag/v0.6.2",
+    "notes": "VISAI ST Tamil (cmap 3:1) support, independent Keyboard & Voice engines, Groq & Google Gemini voice typing, verified on Photoshop CS4 Extended & 2022, no Keyman required."
   },
   "beta": null
 }
