@@ -62,6 +62,11 @@ h3{font-size:20px;margin:0;color:#bfbeff}.modes p{margin:3px 0 18px;font-size:15
 .uni-card:hover{border-color:var(--mint);transform:translateY(-2px)}
 .uni-card strong{font-size:16px;color:#fff}
 .uni-dl{margin-top:auto;padding-top:6px;font-size:13px;font-weight:600;color:var(--mint)}
+.tutorial-player{position:relative;width:100%;aspect-ratio:16/9;border-radius:22px;border:1px solid #888bff70;background:#090d20;overflow:hidden;box-shadow:0 26px 80px #0007,inset 0 1px 0 #ffffff25}
+.tutorial-player video{display:block;width:100%;height:100%;object-fit:cover;background:#090d20}
+.tutorial-meta{display:flex;align-items:center;flex-wrap:wrap;gap:18px;margin-top:16px}
+.tutorial-meta .fine{margin-left:auto}
+@media(max-width:600px){.tutorial-meta .fine{margin-left:0;width:100%}.tutorial-player{border-radius:16px}}
 .video-placeholder{position:relative;width:100%;aspect-ratio:16/9;max-height:520px;border-radius:22px;border:1px dashed #888bff70;background:radial-gradient(ellipse at 50% 40%,#342c7990,transparent 65%),#121733;display:grid;place-items:center;text-align:center;padding:28px;overflow:hidden}
 .vp-inner{max-width:480px}
 .vp-play{width:76px;height:76px;border-radius:50%;margin:0 auto 18px;display:grid;place-items:center;font-size:26px;color:var(--mint);background:#1b2250;border:2px solid #70f7dd80;box-shadow:0 0 40px #70f7dd28;padding-left:4px}
