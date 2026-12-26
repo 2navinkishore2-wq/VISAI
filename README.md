@@ -1,24 +1,25 @@
-[![VISAI — Tamil Keyboard & Voice Typing](docs/cover.png)](https://2navinkishore2-wq.github.io/VISAI/)
+[![VISAI v0.7.0 Copper Fox Edition — Tamil Keyboard & Voice Typing](docs/assets/app-studio.png)](https://2navinkishore2-wq.github.io/VISAI/)
 
-# VISAI · Tamil Keyboard & Voice Typing
+# VISAI · விசை — v0.7.0 Copper Fox Edition
 
-[![Release](https://img.shields.io/github/v/release/2navinkishore2-wq/VISAI?style=flat-square&color=5645ef)](https://github.com/2navinkishore2-wq/VISAI/releases/latest)
-[![Downloads](https://img.shields.io/github/downloads/2navinkishore2-wq/VISAI/total?style=flat-square&color=008577)](https://github.com/2navinkishore2-wq/VISAI/releases)
-[![Stars](https://img.shields.io/github/stars/2navinkishore2-wq/VISAI?style=flat-square)](https://github.com/2navinkishore2-wq/VISAI/stargazers)
-![Windows x64](https://img.shields.io/badge/Windows-x64-1263ba?style=flat-square)
+[![Release](https://img.shields.io/github/v/release/2navinkishore2-wq/VISAI?style=flat-square&color=D58B4A)](https://github.com/2navinkishore2-wq/VISAI/releases/latest)
+[![Downloads](https://img.shields.io/github/downloads/2navinkishore2-wq/VISAI/total?style=flat-square&color=7A8258)](https://github.com/2navinkishore2-wq/VISAI/releases)
+[![Stars](https://img.shields.io/github/stars/2navinkishore2-wq/VISAI?style=flat-square&color=9F5928)](https://github.com/2navinkishore2-wq/VISAI/stargazers)
+![Windows x64](https://img.shields.io/badge/Windows-x64-6B4F39?style=flat-square)
 
 Designed for **Graphic Designers, Poster Designers, and Printing Professionals** on Windows x64. Free, lightweight, and works **without Keyman**.
 
-**[Official Website](https://2navinkishore2-wq.github.io/VISAI/) · [Download Windows Installer (v0.6.2)](https://github.com/2navinkishore2-wq/VISAI/releases/download/v0.6.2/VISAI_Setup.exe) · [Portable EXE](https://github.com/2navinkishore2-wq/VISAI/releases/download/v0.6.2/VISAI.exe) · [Release Notes](https://github.com/2navinkishore2-wq/VISAI/releases/tag/v0.6.2)**
+**[Official Website](https://2navinkishore2-wq.github.io/VISAI/) · [Download Windows Installer (v0.7.0)](https://github.com/2navinkishore2-wq/VISAI/releases/download/v0.7.0/VISAI_Setup.exe) · [Portable EXE](https://github.com/2navinkishore2-wq/VISAI/releases/download/v0.7.0/VISAI.exe) · [Release Notes](https://github.com/2navinkishore2-wq/VISAI/releases/tag/v0.7.0)**
 
-## Highlights (v0.6.2 Stable)
+## Highlights (v0.7.0 Copper Fox Edition · Stable)
 
-- **Tamil Keyboard Typing** — Built-in native Tamil Typewriter 5 engine (no Keyman or `Tamil.kmx` required), plus Tamil99, Unicode Typewriter, Bamini, and Phonetic Tamil.
-- **VISAI Kural Voice Typing** — Supports both **Groq API** (`https://console.groq.com/keys`) and **Google Gemini API** (`https://aistudio.google.com/apikey`) using your own encrypted personal API key.
-- **Independent Keyboard & Voice Engines** — Keyboard and Voice encoding settings never interfere with each other.
-- **Smart Assistant** — Beginner, Smart, and Pro floating helper (`Ctrl+Shift+Space`).
+- **Copper Fox Edition Visual Identity** — Espresso Dark, Copper Gold, Bronze, Warm Ivory, and Muted Sage UI with a matching Warm Ivory Light theme, System theme detection, and new multi-resolution Copper Fox icon (`16×16`–`256×256`).
+- **Animated Copper Fox Companion** — Lightweight native WPF mascot with breathing, periodic eye blinking, and Listening/Processing/Success/Error/Resting states (automatically pauses when hidden, minimized, or Reduced Motion is enabled).
+- **Redesigned Floating Helpers** — Updated Beginner & Smart Assist Keyboard Helper (`Ctrl+Shift+Space`) and compact `KuralBar` voice capsule (`Ctrl+Shift+M`) while preserving 100% of the verified Tamil keyboard mapping and `RegisterHotKey` behavior.
+- **Copper Fox Installer (`Setup.cs`)** — In-place upgrade, `.bak` rollback backup, settings & DPAPI API key preservation, and Espresso/Copper dialog styling.
+- **Tamil Keyboard Typing** — Independent native Tamil Typewriter 5 engine (no Keyman or `Tamil.kmx` required), plus Tamil99, Unicode Typewriter, Bamini, and Phonetic Tamil.
+- **VISAI Kural Voice Typing** — Supports both **Groq API** (`https://console.groq.com/keys`) and **Google Gemini API** (`https://aistudio.google.com/apikey`) using your own DPAPI-encrypted personal API key.
 - **Font Compatibility** — Dedicated support for **VISAI ST Tamil** (`cmap 3:1` rebuilt from Senthamil), **SR-Tamil**, and **Unicode Tamil** (Google Fonts).
-- **Verified Photoshop Versions** — Adobe Photoshop CS4 Extended & Adobe Photoshop 2022.
 
 ## Keyboard Shortcuts
 
@@ -27,15 +28,15 @@ Designed for **Graphic Designers, Poster Designers, and Printing Professionals**
 | `F8` | Switch Typing Mode |
 | `F9` | Tamil Typing ON |
 | `F10` | Tamil Typing OFF |
-| `Ctrl+Shift+M` | Voice Typing |
-| `Ctrl+Shift+Space` | Smart Assistant |
+| `Ctrl+Shift+M` | Voice Typing (`KuralBar`) |
+| `Ctrl+Shift+Space` | Floating Keyboard Helper |
 
-## Checksums (`v0.6.2`)
+## Checksums (`v0.7.0`)
 
 | File | Size | SHA-256 |
 | :--- | :--- | :--- |
-| `VISAI_Setup.exe` | 3,633,152 B | `3ec5ff879166afdfb4da5ad0d8be8f402f2feb68e662e2153ae88d7fc7fc672e` |
-| `VISAI.exe` | 3,494,400 B | `403d3d1e4a4f9d215a1d7766304b2d801d2c983e5c2fa09b32db7c9ea4c01b30` |
+| `VISAI_Setup.exe` | 3,335,168 B (3.18 MB) | `ef8b767df2c78a0b0d53dde5a92fdccee649b68695241f496ee97e15e7f98262` |
+| `VISAI.exe` | 3,221,504 B (3.07 MB) | `4861731c8019556395de955658055671d05aadc7a24c72dc0fdd3c64bbe6638a` |
 
 ## Third-Party Fonts Notice
 

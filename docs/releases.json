@@ -1,20 +1,25 @@
 ﻿{
-  "generated_at": "2026-12-24T11:36:00Z",
+  "generated_at": "2026-12-26T14:36:00Z",
   "repo": "2navinkishore2-wq/VISAI",
   "stable": {
-    "tag": "v0.6.2",
-    "version": "0.6.2",
-    "title": "Official Stable Release",
-    "published_at": "2026-12-24",
-    "size_mb": "3.46",
+    "tag": "v0.7.0",
+    "version": "0.7.0",
+    "edition": "Copper Fox Edition",
+    "title": "Copper Fox Edition — Official Stable Release",
+    "published": true,
+    "published_at": "2026-12-26",
+    "size_mb": "3.18",
+    "exe_size_mb": "3.07",
     "requires_keyman": false,
-    "sha256_setup": "3ec5ff879166afdfb4da5ad0d8be8f402f2feb68e662e2153ae88d7fc7fc672e",
-    "sha256_exe": "403d3d1e4a4f9d215a1d7766304b2d801d2c983e5c2fa09b32db7c9ea4c01b30",
-    "setup_url": "https://github.com/2navinkishore2-wq/VISAI/releases/download/v0.6.2/VISAI_Setup.exe",
-    "exe_url": "https://github.com/2navinkishore2-wq/VISAI/releases/download/v0.6.2/VISAI.exe",
-    "checksum_url": "https://github.com/2navinkishore2-wq/VISAI/releases/download/v0.6.2/SHA256SUMS.txt",
-    "release_url": "https://github.com/2navinkishore2-wq/VISAI/releases/tag/v0.6.2",
-    "notes": "VISAI ST Tamil (cmap 3:1) support, independent Keyboard & Voice engines, Groq & Google Gemini voice typing, verified on Photoshop CS4 Extended & 2022, no Keyman required."
+    "sha256_setup": "ef8b767df2c78a0b0d53dde5a92fdccee649b68695241f496ee97e15e7f98262",
+    "sha256_exe": "4861731c8019556395de955658055671d05aadc7a24c72dc0fdd3c64bbe6638a",
+    "setup_url": "https://github.com/2navinkishore2-wq/VISAI/releases/download/v0.7.0/VISAI_Setup.exe",
+    "exe_url": "https://github.com/2navinkishore2-wq/VISAI/releases/download/v0.7.0/VISAI.exe",
+    "checksum_url": "https://github.com/2navinkishore2-wq/VISAI/releases/download/v0.7.0/SHA256SUMS.txt",
+    "release_url": "https://github.com/2navinkishore2-wq/VISAI/releases/tag/v0.7.0",
+    "live_fallback_tag": "v0.6.2",
+    "live_fallback_url": "https://github.com/2navinkishore2-wq/VISAI/releases/tag/v0.6.2",
+    "notes": "Copper Fox visual redesign, animated Fox mascot, rebuilt floating keyboard helper, KuralBar voice capsule, Copper Fox installer, Warm Ivory light theme, VISAI ST Tamil (cmap 3:1), SR-Tamil, Unicode Tamil, Groq & Google Gemini voice typing, no Keyman required."
   },
   "beta": null
 }
